@@ -1,0 +1,23 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+namespace: my-app
+
+resources:
+  - namespace/namespace.yaml
+  - rbac/serviceaccount.yaml
+  - rbac/role.yaml
+  - rbac/rolebinding.yaml
+  - common/configmap.yaml
+  - common/secret.yaml
+  - persistent-volume/pv.yaml
+  - persistent-volume/pvc.yaml
+  - deployment/deployment.yaml
+  - deployment/service.yaml
+  - deployment/ingress.yaml
+  - deployment/hpa.yaml
+  - statefulset/statefulset.yaml
+  - statefulset/service.yaml
+  - daemonset/daemonset.yaml
+  - jobs/job.yaml
+  - cronjobs/cronjob.yaml
